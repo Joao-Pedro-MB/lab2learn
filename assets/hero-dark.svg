@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="lab2learn v2.0 — Multi-Paradigm Databases, Knowledge Graphs & Neuro-Symbolic AI Laboratory">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111c36"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg-dark)"/>
+  <g opacity="0.14" stroke="#60a5fa" stroke-width="1">
+    <line x1="740" y1="40" x2="1160" y2="280"/>
+    <line x1="820" y1="30" x2="1140" y2="210"/>
+    <line x1="770" y1="270" x2="1150" y2="60"/>
+    <circle cx="880" cy="110" r="36" fill="none"/>
+    <circle cx="1010" cy="185" r="50" fill="none"/>
+    <circle cx="1085" cy="95" r="24" fill="none"/>
+  </g>
+  <!-- Decorative paradigm pipeline nodes on right -->
+  <g transform="translate(765, 58)">
+    <rect x="0" y="0" width="175" height="44" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="88" y="27" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="13" font-weight="700">σ · π · ⨝ · ▷ · ÷</text>
+    <rect x="200" y="0" width="175" height="44" rx="10" fill="#1e293b" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="288" y="27" text-anchor="middle" fill="#ccfbf1" font-family="ui-monospace, monospace" font-size="13" font-weight="700">DuckDB 2.0 SQL</text>
+
+    <rect x="0" y="76" width="175" height="44" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="88" y="103" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, monospace" font-size="13" font-weight="700">XML · FHIR · Cypher</text>
+    <rect x="200" y="76" width="175" height="44" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="288" y="103" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, monospace" font-size="13" font-weight="700">RDF · SPARQL 1.1</text>
+
+    <rect x="0" y="152" width="175" height="44" rx="10" fill="#1e293b" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="88" y="179" text-anchor="middle" fill="#ffe4e6" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Vector RRF · IVF</text>
+    <rect x="200" y="152" width="175" height="44" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="288" y="179" text-anchor="middle" fill="#ede9fe" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Pub/Sub · Prolog</text>
+
+    <line x1="175" y1="22" x2="200" y2="22" stroke="#64748b" stroke-width="2"/>
+    <line x1="175" y1="98" x2="200" y2="98" stroke="#64748b" stroke-width="2"/>
+    <line x1="175" y1="174" x2="200" y2="174" stroke="#64748b" stroke-width="2"/>
+    <line x1="88" y1="44" x2="88" y2="76" stroke="#64748b" stroke-width="2"/>
+    <line x1="288" y1="120" x2="288" y2="152" stroke="#64748b" stroke-width="2"/>
+  </g>
+  <rect x="52" y="54" width="215" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+  <text x="160" y="72" text-anchor="middle" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">v2.0 · 7-PILLAR CURRICULUM</text>
+  <text x="52" y="142" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">lab2learn</text>
+  <rect x="52" y="156" width="220" height="4" rx="2" fill="url(#accent-grad)"/>
+  <text x="52" y="198" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="500">Multi-Paradigm Databases, Knowledge Graphs,</text>
+  <text x="52" y="226" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="500">DuckDB Vector Search &amp; Neuro-Symbolic AI Lab</text>
+  <text x="52" y="268" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13">12 Pre-Executed Notebooks · 36 Graded Challenges · Python 3.15 · DuckDB 2.0 · TypeScript 7 Studio</text>
+</svg>

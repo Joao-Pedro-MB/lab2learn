@@ -1,0 +1,216 @@
+[
+  {
+    "case_id": "cabot-1906-01",
+    "title": "Epigastric Pain, Hematemesis & Melena in a 47-Year-Old Liquor Dealer",
+    "source": "Richard C. Cabot, Case Teaching in Medicine (1906, Public Domain), Case 1",
+    "patient_age": 47,
+    "patient_sex": "M",
+    "text": "A 47-year-old liquor dealer presents with severe abdominal pain in the epigastrium, nausea, vomiting blood (bright red hematemesis), black stools (melena), weight loss, and pale mucous membranes suggesting anemia. History of heavy alcoholism with prior episodes of bloody vomiting. Physical exam reveals slight tenderness over epigastrium, liver enlargement, and splenomegaly. Pulse 100, temperature 98.4F (no fever). Urine shows no sugar and no albumen. Hemoglobin 50 percent. No chest pain and no cough.",
+    "expected_affirmed_symptoms": [
+      "abdominal pain",
+      "nausea",
+      "vomiting blood",
+      "anemia",
+      "weight loss",
+      "tenderness"
+    ],
+    "expected_negated_terms": [
+      "fever",
+      "sugar",
+      "albumen",
+      "chest pain",
+      "cough"
+    ],
+    "expected_treatments": [],
+    "expected_tests": [
+      "hemoglobin",
+      "urine"
+    ],
+    "expected_differential": [
+      "cirrhosis of the liver",
+      "gastritis",
+      "stomach ulcer",
+      "anemia"
+    ],
+    "clinical_flags": [
+      "gi_bleeding_emergency",
+      "alcohol_liver_risk"
+    ]
+  },
+  {
+    "case_id": "cabot-1906-02",
+    "title": "Exertional Dyspnea, Orthopnea & Ankle Swelling",
+    "source": "Adapted from Richard C. Cabot, Case Teaching in Medicine (1906, Public Domain)",
+    "patient_age": 64,
+    "patient_sex": "M",
+    "text": "A 64-year-old retired machinist reports progressive shortness of breath on exertion, difficulty breathing when lying flat, persistent fatigue, leg swelling, and coughing with occasional chest tightness. Blood pressure is elevated (high blood pressure). Echocardiogram shows reduced ejection fraction and elevated serum creatinine. Denies fever, no chills, and denies rash. Currently prescribed ibuprofen for knee pain.",
+    "expected_affirmed_symptoms": [
+      "shortness of breath",
+      "difficulty breathing",
+      "fatigue",
+      "swelling",
+      "coughing",
+      "chest tightness"
+    ],
+    "expected_negated_terms": [
+      "fever",
+      "chills",
+      "rash"
+    ],
+    "expected_treatments": [
+      "ibuprofen"
+    ],
+    "expected_tests": [
+      "echocardiogram",
+      "serum creatinine"
+    ],
+    "expected_differential": [
+      "congestive heart failure",
+      "coronary artery disease",
+      "chronic kidney disease"
+    ],
+    "clinical_flags": [
+      "nsaid_contraindicated_hf_ckd",
+      "cardiopulmonary_decompensation"
+    ]
+  },
+  {
+    "case_id": "cabot-polysemy-03",
+    "title": "Environmental Polysemy Trap (Cold Room vs. Upper Respiratory Infection)",
+    "source": "Clinical NER Disambiguation Benchmark (inspired by llm2learn NER experiments)",
+    "patient_age": 31,
+    "patient_sex": "F",
+    "text": "The hospital ward room was cold overnight because the thermostat malfunctioned, so the patient asked for an extra blanket. She has no fever, no sore throat, and denies coughing or shortness of breath. Routine lab panel and urinalysis are normal. Only complaint is mild headache after poor sleep.",
+    "expected_affirmed_symptoms": [
+      "headache"
+    ],
+    "expected_negated_terms": [
+      "fever",
+      "sore throat",
+      "coughing",
+      "shortness of breath"
+    ],
+    "expected_treatments": [],
+    "expected_tests": [
+      "urinalysis"
+    ],
+    "expected_differential": [
+      "migraine",
+      "tension headache"
+    ],
+    "clinical_flags": [
+      "polysemy_cold_non_clinical"
+    ]
+  },
+  {
+    "case_id": "cabot-sepsis-04",
+    "title": "Acute Dysuria, Flank Pain, High Fever & Confusion",
+    "source": "Emergency Triage Vignette (Cabot / Rotmensch Knowledge Graph Benchmark)",
+    "patient_age": 73,
+    "patient_sex": "F",
+    "text": "A 73-year-old woman arrives with high fever, chills, flank pain, pain during urination, blood in urine, nausea, weakness, and new-onset confusion. Heart rate is rapid (fast heart rate) and low blood pressure is noted on triage. Urine culture ordered and blood culture pending. Patient has documented penicillin allergy; denies chest pain.",
+    "expected_affirmed_symptoms": [
+      "fever",
+      "chills",
+      "flank pain",
+      "pain during urination",
+      "blood in urine",
+      "nausea",
+      "weakness",
+      "confusion",
+      "fast heart rate",
+      "low blood pressure"
+    ],
+    "expected_negated_terms": [
+      "chest pain"
+    ],
+    "expected_treatments": [],
+    "expected_tests": [
+      "urine culture",
+      "blood culture"
+    ],
+    "expected_differential": [
+      "urinary tract infection",
+      "sepsis",
+      "acute renal failure"
+    ],
+    "clinical_flags": [
+      "sepsis_red_flag",
+      "beta_lactam_allergy"
+    ]
+  },
+  {
+    "case_id": "cabot-acs-05",
+    "title": "Crushing Substernal Chest Pain Radiating to Left Arm",
+    "source": "Acute Coronary Syndrome Triage Vignette",
+    "patient_age": 59,
+    "patient_sex": "M",
+    "text": "A 59-year-old male smoker presents with acute severe chest pain, chest pressure, shortness of breath, sweating, dizziness, and nausea starting 45 minutes ago. ECG shows ST-segment elevation and troponin test is ordered. Aspirin administered en route. Denies bleeding, no history of stroke, and no abdominal pain.",
+    "expected_affirmed_symptoms": [
+      "chest pain",
+      "chest pressure",
+      "shortness of breath",
+      "sweating",
+      "dizziness",
+      "nausea"
+    ],
+    "expected_negated_terms": [
+      "bleeding",
+      "stroke",
+      "abdominal pain"
+    ],
+    "expected_treatments": [
+      "aspirin"
+    ],
+    "expected_tests": [
+      "ecg",
+      "troponin"
+    ],
+    "expected_differential": [
+      "heart attack",
+      "angina",
+      "coronary artery disease"
+    ],
+    "clinical_flags": [
+      "acute_coronary_emergency"
+    ]
+  },
+  {
+    "case_id": "cabot-hepatic-06",
+    "title": "Right Upper Quadrant Pain, Jaundice & Dark Urine",
+    "source": "Hepatobiliary Triage Vignette",
+    "patient_age": 52,
+    "patient_sex": "F",
+    "text": "A 52-year-old woman presents with sharp abdominal pain in upper abdomen after fatty meals, nausea, vomiting, yellowing of skin (jaundice), itching, dark urine, and fever with chills. Abdominal ultrasound demonstrates gallstones and bile duct dilation. Currently taking acetaminophen; denies shortness of breath and no blood in stool.",
+    "expected_affirmed_symptoms": [
+      "abdominal pain",
+      "pain in upper abdomen",
+      "nausea",
+      "vomiting",
+      "jaundice",
+      "itching",
+      "dark urine",
+      "fever",
+      "chills"
+    ],
+    "expected_negated_terms": [
+      "shortness of breath",
+      "blood in stool"
+    ],
+    "expected_treatments": [
+      "acetaminophen"
+    ],
+    "expected_tests": [
+      "ultrasound"
+    ],
+    "expected_differential": [
+      "gallstones",
+      "cholecystitis",
+      "hepatitis a"
+    ],
+    "clinical_flags": [
+      "hepatotoxic_drug_caution",
+      "biliary_infection_alert"
+    ]
+  }
+]

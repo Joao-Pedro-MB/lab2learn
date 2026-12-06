@@ -1,0 +1,12 @@
+before,after,lag_days
+Começo,Compra,0
+Começo,Preparação,0
+Começo,Pedido,0
+Compra,Produção,0
+Preparação,Produção,1
+Produção,Embalagem,0
+Pedido,Faturamento,0
+Embalagem,Transporte,0
+Embalagem,Faturamento,0
+Transporte,Fim,0
+Faturamento,Fim,0

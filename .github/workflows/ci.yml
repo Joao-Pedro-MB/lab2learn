@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  python:
+    name: Python 3.15 (Ruff + ty + Pytest + 7-Pillar CLI Tour)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Setup Python 3.15
+        run: uv python install 3.15
+
+      - name: Sync dependencies
+        run: uv sync --dev
+
+      - name: Lint & format check (Ruff)
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: Static type check (Astral ty)
+        run: uv run ty check src
+
+      - name: Run unit & notebook verification tests (Pytest)
+        run: uv run pytest -v
+
+      - name: Run dataset audit & 7-pillar live tour
+        run: |
+          uv run lab2learn verify-data
+          uv run lab2learn tour
+
+  web-workbench:
+    name: Web Workbench (Biome 2 + TypeScript 7 + Vitest 5 + Vite 8)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install web dependencies
+        run: npm ci
+
+      - name: Lint & format check (Biome 2)
+        run: npm run lint
+
+      - name: Typecheck (TypeScript 7)
+        run: npm run typecheck
+
+      - name: Unit tests (Vitest 5)
+        run: npm test
+
+      - name: Production bundle (Vite 8)
+        run: npm run build

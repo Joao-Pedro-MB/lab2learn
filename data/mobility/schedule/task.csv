@@ -1,0 +1,10 @@
+id,name,duration_days,team
+Começo,Começo do Processo,0,PMO
+Compra,Compra de Matéria Prima,5,Suprimentos
+Preparação,Preparação de Equipamento,3,Engenharia
+Pedido,Pedido de Produto,2,Comercial
+Produção,Produção em Lote,6,Manufatura
+Embalagem,Embalagem e Rotulagem,2,Manufatura
+Transporte,Transporte e Entrega,4,Logística
+Faturamento,Faturamento Fiscal,2,Financeiro
+Fim,Encerramento do Pedido,0,PMO

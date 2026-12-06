@@ -1,0 +1,74 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lab2learn"
+version = "2.0.0"
+description = "Multi-paradigm databases, knowledge graphs, DuckDB vector search, biomedical data science, and neuro-symbolic AI agents laboratory."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [
+    { name = "João Pedro de Moraes Bonucci" }
+]
+keywords = [
+    "databases",
+    "relational-algebra",
+    "duckdb",
+    "sql",
+    "knowledge-graphs",
+    "cypher",
+    "sparql",
+    "vector-database",
+    "biomedical-data-science",
+    "neuro-symbolic-ai",
+    "education",
+]
+dependencies = [
+    "duckdb>=2.0",
+    "polars>=2.0",
+    "lxml>=6.0",
+    "rdflib>=7.5",
+    "networkx>=3.6",
+    "numpy>=2.4",
+    "scipy>=1.17",
+    "scikit-learn>=1.8",
+    "matplotlib>=3.10",
+]
+
+[project.scripts]
+lab2learn = "lab2learn.cli:main"
+
+[project.urls]
+Homepage = "https://joao-pedro-mb.github.io/lab2learn/"
+Repository = "https://github.com/Joao-Pedro-MB/lab2learn"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "ruff>=0.15",
+    "ty>=1.0",
+    "nbformat>=5.10",
+    "nbclient>=0.10",
+    "ipykernel>=7.0",
+    "jupyterlab>=4.3",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lab2learn"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/_nb_*.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

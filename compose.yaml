@@ -1,0 +1,14 @@
+services:
+  lab2learn:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/home/labuser/lab2learn/notebooks
+      - ./data:/home/labuser/lab2learn/data:ro
+    environment:
+      - OLLAMA_HOST=${OLLAMA_HOST:-http://host.docker.internal:11434}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

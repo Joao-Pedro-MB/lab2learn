@@ -1,0 +1,22 @@
+{
+  "name": "lab2learn-workbench",
+  "version": "2.0.0",
+  "description": "Interactive Multi-Paradigm Data Lab: Relational Algebra & SQL Compiler, Network Science Explorer, DuckDB Vector Hybrid RRF Triage, and Neuro-Symbolic Clinical Agents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src tests",
+    "format": "biome format --write src tests",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
